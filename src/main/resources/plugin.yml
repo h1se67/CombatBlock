@@ -1,0 +1,14 @@
+name: CombatBlock
+version: '1.0'
+main: ru.myserver.combatblock.CombatBlockPlugin
+api-version: '1.21.11'
+commands:
+  combatblock:
+    description: Перезагрузить конфиг CombatBlock
+    usage: /combatblock reload
+    permission: combatblock.admin
+permissions:
+  combatblock.admin:
+    default: op
+  combatblock.bypass:
+    default: false

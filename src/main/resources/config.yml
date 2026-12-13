@@ -1,0 +1,6 @@
+# Сколько секунд длится бой после удара
+seconds: 30
+# Миры, где комбатблок не работает (например мини-игры)
+disabled-worlds: []
+# Команды, запрещённые во время боя
+blocked-commands: [spawn, home, tpa, tpaccept, tpahere, warp, rtp, back, hub, lobby]
